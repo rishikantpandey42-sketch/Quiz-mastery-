@@ -1,0 +1,6 @@
+{
+  "name": "TMPS Quiz Arena",
+  "description": "Premium television-style live quiz competition system for TMPS International School & College, designed for auditorium projector displays and real-time controller interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
